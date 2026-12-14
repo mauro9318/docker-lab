@@ -1,0 +1,6 @@
+# .dockerignore
+.git
+.env
+__pycache__/
+venv/
+*.log
